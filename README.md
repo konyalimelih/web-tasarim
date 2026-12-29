@@ -3,7 +3,7 @@
 Siyah zemin üzerinde dikey (`9:16` / `1080×1920`) olarak açılan, seçilen ismin yan yana tekrarından oluşan 3B gül buketi ve farklı 3B şekil / çerçeve animasyonu. Harici kütüphane veya CDN gerektirmez; doğrudan tarayıcıda ve **GitHub Pages** üzerinde çalışır.
 
 ## Özellikler
-- **Yan Yana Bütün İsim (`Sude Sude Sude`):** Tüm güller, yapraklar, saplar, buket ambalajı, kurdele, cipso ve iç çerçeve gülleri girilen isimle oluşturulur.
+- **Yan Yana Bütün İsim (`isim isim isim`):** Tüm güller, yapraklar, saplar, buket ambalajı, kurdele, cipso ve iç çerçeve gülleri girilen isimle oluşturulur.
 - **7 Farklı 3B Şekil:** Gül Buketi, 3B Kalp, Kelebek, Yıldız, Sonsuzluk (∞), Taç, Gül Küresi.
 - **9 Farklı İç Çerçeve:** Kutu (Dikdörtgen), Kalp, Çelenk (Daire), Oval, Elmas, Kemer, Yıldız, Kelebek, Sonsuzluk.
 - **Kelebek Çerçevesi Özel Finali (+5 sn → 20 sn):** 15. saniyeden sonra güller tam bir kelebeğe dönüşür, kanat çırpar ve altın yıldız tozu iziyle uçup gider.
@@ -12,7 +12,7 @@ Siyah zemin üzerinde dikey (`9:16` / `1080×1920`) olarak açılan, seçilen is
 
 ## Klasör Yapısı
 ```text
-sude-gul/
+web-gul/
 ├── index.html             # Ana sayfa ve kontrol arayüzü
 ├── README.md              # Proje açıklaması
 ├── .gitignore
@@ -30,7 +30,7 @@ sude-gul/
 ```
 
 ## GitHub'a Yükleme ve GitHub Pages ile Yayınlama
-1. GitHub'da yeni bir depo (repository) oluşturun (ör. `sude-gul`).
+1. GitHub'da yeni bir depo (repository) oluşturun (ör. `web-gul`).
 2. Bu klasörde aşağıdaki komutları çalıştırın:
    ```bash
    git remote add origin https://github.com/<kullanici-adin>/sude-gul.git
