@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3B İsimli Gül Buketi</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="stage">
+    <canvas id="c" width="1080" height="1920"></canvas>
+  </div>
+
+  <div class="controls" aria-label="Kontroller">
+    <div class="field">
+      <label for="name">İsim</label>
+      <input id="name" type="text" value="Sude" maxlength="20" placeholder="Sude" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="msg">Mesaj</label>
+      <input id="msg" type="text" value="İyiki Varsın" maxlength="40" placeholder="İyiki Varsın" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="msg2">2. Mesaj</label>
+      <input id="msg2" type="text" value="Mutlu Yıllar" maxlength="40" placeholder="Mutlu Yıllar" autocomplete="off">
+    </div>
+    <div class="field field-select">
+      <label for="shape">3B Şekil</label>
+      <select id="shape">
+        <option value="bouquet" selected>Gül Buketi</option>
+        <option value="heart">3B Kalp</option>
+        <option value="butterfly">Kelebek</option>
+        <option value="star">Yıldız</option>
+        <option value="infinity">Sonsuzluk (∞)</option>
+        <option value="crown">Taç</option>
+        <option value="dome">Gül Küresi</option>
+      </select>
+    </div>
+    <div class="field field-select">
+      <label for="frame">Çerçeve</label>
+      <select id="frame">
+        <option value="rect" selected>Kutu (Dikdörtgen)</option>
+        <option value="heart">Kalp</option>
+        <option value="circle">Çelenk (Daire)</option>
+        <option value="oval">Oval</option>
+        <option value="diamond">Elmas</option>
+        <option value="arch">Kemer</option>
+        <option value="star">Yıldız</option>
+        <option value="butterfly">Kelebek</option>
+        <option value="infinity">Sonsuzluk</option>
+      </select>
+    </div>
+    <div class="field field-select">
+      <label for="mode">Çizim</label>
+      <select id="mode">
+        <option value="webgl" selected>WebGL (hızlı)</option>
+        <option value="2d">Canvas 2D</option>
+      </select>
+    </div>
+    <div class="buttons">
+      <button id="replay" type="button">Baştan Oynat</button>
+      <button id="rec" type="button">Videoyu İndir (15 sn)</button>
+    </div>
+    <span id="status" role="status" aria-live="polite"></span>
+  </div>
+
+  <script src="./js/config.js" defer></script>
+  <script src="./js/atlas.js" defer></script>
+  <script src="./js/shapes3d.js" defer></script>
+  <script src="./js/frames2d.js" defer></script>
+  <script src="./js/renderer-webgl.js" defer></script>
+  <script src="./js/renderer-2d.js" defer></script>
+  <script src="./js/recorder.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
